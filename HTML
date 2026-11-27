@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MentorIA - Seu Guia de Carreira</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Barra Lateral -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-icon">AI</div>
+                <h2>MentorIA</h2>
+            </div>
+            
+            <button class="btn-new-chat">+ Nova Sessão</button>
+
+            <div class="menu-section">
+                <p class="section-title">Trilhas Sugeridas</p>
+                <ul class="nav-list">
+                    <li class="active"><a href="#">💻 Transição para Tech</a></li>
+                    <li><a href="#">📄 Revisão de Currículo</a></li>
+                    <li><a href="#">🎤 Simulação de Entrevista</a></li>
+                    <li><a href="#">📈 Plano de 90 Dias</a></li>
+                </ul>
+            </div>
+
+            <div class="user-profile">
+                <div class="avatar">VC</div>
+                <div class="user-info">
+                    <span class="name">Você (Dev Iniciante)</span>
+                    <span class="status">Foco: Front-end</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Área Principal do Chat -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <div>
+                    <h1>Mentor de Carreira Digital</h1>
+                    <p>Especialista em desenvolvimento profissional e mercado de trabalho</p>
+                </div>
+                <span class="badge-online">● IA Online</span>
+            </header>
+
+            <!-- Histórico de Mensagens -->
+            <div class="messages-container">
+                <!-- Mensagem da IA -->
+                <div class="message ai">
+                    <div class="msg-avatar">AI</div>
+                    <div class="msg-content">
+                        <p>Olá! Sou seu mentor de carreiras. Analisei seu perfil e vi que você está começando com <strong>HTML e CSS</strong>. Como posso te ajudar hoje?</p>
+                        <div class="suggestions">
+                            <span>Como montar meu portfólio?</span>
+                            <span>O que estudar depois do CSS?</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mensagem do Usuário -->
+                <div class="message user">
+                    <div class="msg-content">
+                        <p>Quero conseguir minha primeira vaga como desenvolvedor Front-end. Quais projetos devo colocar no portfólio?</p>
+                    </div>
+                    <div class="msg-avatar">VC</div>
+                </div>
+
+                <!-- Resposta da IA -->
+                <div class="message ai">
+                    <div class="msg-avatar">AI</div>
+                    <div class="msg-content">
+                        <p>Excelente objetivo! Recrutadores buscam projetos que resolvam problemas reais. Recomendo 3 pilares:</p>
+                        <ul>
+                            <li><strong>Landing Page Responsiva:</strong> Mostra domínio de Flexbox, Grid e adaptação para celulares.</li>
+                            <li><strong>Interface de Sistema (Dashboard):</strong> Como esta tela que você está usando agora! Demonstra organização visual.</li>
+                            <li><strong>Clone de App Famoso:</strong> Recrie a interface do Spotify ou Netflix para provar atenção aos detalhes.</li>
+                        </ul>
+                        <p>Quer que eu gere um roteiro de estudos de 4 semanas para você construir esses projetos?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caixa de Entrada -->
+            <footer class="input-area">
+                <form class="input-form" action="#">
+                    <input type="text" placeholder="Digite sua dúvida sobre carreira, currículo ou estudos..." required>
+                    <button type="submit">Enviar</button>
+                </form>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
